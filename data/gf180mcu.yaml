@@ -1,0 +1,8 @@
+DESIGN_NAME: sha1
+PDK: gf180mcuD
+VERILOG_FILES:
+  - dir::../src/rtl/sha1.v
+  - dir::../src/rtl/sha1_core.v
+  - dir::../src/rtl/sha1_w_mem.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 100 # ns (10 MHz)
