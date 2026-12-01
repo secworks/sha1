@@ -1,6 +1,6 @@
 sha1
 ====
-
+Verilog implementation of the SHA-1 cryptgraphic hash function.
 ### Actions
 [![Icarus Verilog](https://github.com/secworks/sha1/actions/workflows/icarus.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/sha1/actions/workflows/icarus.yml)
 [![Verilator lint](https://github.com/secworks/sha1/actions/workflows/verilator.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/sha1/actions/workflows/verilator.yml)
@@ -16,7 +16,6 @@ sha1
 [![Edalize](https://img.shields.io/badge/Powered%20by-Edalize-blue)](https://github.com/olofk/edalize)
 
 ## Implementation status ##
-
 The core has been completed and been used in several designs. It is
 considered mature and ready to use.. Minor changes are non-functional
 cleanups of code.
@@ -37,6 +36,13 @@ block and digest registers to allow a host to load the next block while
 the current block is being processed.
 
 The implementation also includes a functional model written in Python.
+
+
+### Contact information ##
+Assured provides customer support including customization, integration
+and system development related to the core. For more information,
+please contact [Assured Security
+Consultants](https://www.assured.se/contact).
 
 
 ## Implementation details ##
